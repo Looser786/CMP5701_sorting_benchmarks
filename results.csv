@@ -1,0 +1,31 @@
+Array_Size_Label,Array_Size_N,Algorithm,Time_Seconds,Status
+10^2,100,Selection Sort,0.000207,Completed
+10^2,100,Original Bubble Sort,0.000237,Completed
+10^2,100,Optimised Bubble Sort,0.000802,Completed
+10^2,100,Iterative Insertion Sort,0.000210,Completed
+10^2,100,Recursive Insertion Sort,0.000231,Completed
+10^2,100,Iterative Binary Insertion Sort,0.000127,Completed
+10^2,100,Merge Sort,0.000119,Completed
+10^2,100,Quick Sort (p = first),0.000141,Completed
+10^2,100,Quick Sort (p = middle),0.000088,Completed
+10^2,100,Quick Sort (p = last),0.000115,Completed
+10^4,10000,Selection Sort,1.500872,Completed
+10^4,10000,Original Bubble Sort,3.328101,Completed
+10^4,10000,Optimised Bubble Sort,3.146155,Completed
+10^4,10000,Iterative Insertion Sort,1.287664,Completed
+10^4,10000,Recursive Insertion Sort,1.278460,Completed
+10^4,10000,Iterative Binary Insertion Sort,0.773444,Completed
+10^4,10000,Merge Sort,0.014789,Completed
+10^4,10000,Quick Sort (p = first),0.013547,Completed
+10^4,10000,Quick Sort (p = middle),0.013645,Completed
+10^4,10000,Quick Sort (p = last),0.013685,Completed
+10^6,1000000,Selection Sort,18421.313259,Completed
+10^6,1000000,Original Bubble Sort,42219.616352,Completed
+10^6,1000000,Optimised Bubble Sort,62491.256403,Completed
+10^6,1000000,Iterative Insertion Sort,20099.681753,Completed
+10^6,1000000,Recursive Insertion Sort,N/A,Skipped (Recursion stack overflow at n=10^6)
+10^6,1000000,Iterative Binary Insertion Sort,14258.171513,Completed
+10^6,1000000,Merge Sort,2.226310,Completed
+10^6,1000000,Quick Sort (p = first),2.393477,Completed
+10^6,1000000,Quick Sort (p = middle),2.188857,Completed
+10^6,1000000,Quick Sort (p = last),2.502732,Completed
